@@ -1,7 +1,7 @@
 // Gerado automaticamente pelo GitHub Actions — NÃO editar à mão.
 // Consumido pelo ticker do TITAN.html (window.TITAN_COTACOES).
 window.TITAN_COTACOES = {
-  "ts": "2026-12-23T23:47:50+00:00",
+  "ts": "2026-12-24T19:20:39+00:00",
   "acoes": [
     {
       "symbol": "TRIS3",
