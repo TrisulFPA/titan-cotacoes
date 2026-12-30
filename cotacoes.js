@@ -1,32 +1,32 @@
 // Gerado automaticamente pelo GitHub Actions — NÃO editar à mão.
 // Consumido pelo ticker do TITAN.html (window.TITAN_COTACOES).
 window.TITAN_COTACOES = {
-  "ts": "2026-12-29T20:34:57+00:00",
+  "ts": "2026-12-30T01:36:31+00:00",
   "acoes": [
     {
       "symbol": "TRIS3",
-      "price": 4.63,
-      "pct": 2.21
+      "price": 4.65,
+      "pct": 2.65
     },
     {
       "symbol": "CYRE3",
-      "price": 20.12,
-      "pct": 1.77
+      "price": 20.05,
+      "pct": 1.42
     },
     {
       "symbol": "CURY3",
-      "price": 26.66,
-      "pct": 0.0
+      "price": 26.59,
+      "pct": -0.26
     },
     {
       "symbol": "DIRR3",
-      "price": 8.77,
-      "pct": -0.57
+      "price": 8.82,
+      "pct": 0.0
     },
     {
       "symbol": "EZTC3",
-      "price": 9.45,
-      "pct": 0.21
+      "price": 9.46,
+      "pct": 0.32
     },
     {
       "symbol": "EVEN3",
@@ -40,8 +40,8 @@ window.TITAN_COTACOES = {
     },
     {
       "symbol": "LAVV3",
-      "price": 8.41,
-      "pct": 1.2
+      "price": 8.43,
+      "pct": 1.44
     },
     {
       "symbol": "PLPL3",
@@ -50,8 +50,8 @@ window.TITAN_COTACOES = {
     },
     {
       "symbol": "TEND3",
-      "price": 16.01,
-      "pct": 0.57
+      "price": 16.1,
+      "pct": 1.13
     }
   ]
 };
